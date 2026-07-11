@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Войти в Spotify</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Подключаем иконки Font Awesome для логотипа и глаза -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="div1">
+    <!-- Иконка Spotify сверху по центру -->
+    <i class="fa-brands fa-spotify"></i>
+    
+    <!-- Твоя новая надпись "С возвращением" -->
+    <h1 class="h1">С возвращением! <br> Войдите в Spotify</h1>
+    
+    <div class="inputs">
+      <!-- Поле Email / Логин -->
+      <label>Электронная почта или имя пользователя</label>
+      <input type="text" placeholder="Email или имя пользователя">
+      
+      <!-- Новое поле для Пароля -->
+      <label style="margin-top: 10px;">Пароль</label>
+      <div style="position: relative; display: flex; align-items: center;">
+        <input type="password" placeholder="Пароль" style="width: 100%;">
+      </div>
+    </div>
+    
+    <div>
+      <!-- Твоя зеленая кнопка, теперь "Войти" -->
+      <button class="button1">Войти</button>
+      
+      <h4>или</h4>
+      
+      <!-- Кнопки Google и Apple с измененным текстом -->
+      <div class="buttons">
+        <button class="google-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="20px" height="20px">
+            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.5 24c0-1.55-.15-3.24-.47-4.74H24v9.03h12.75c-.55 2.97-2.22 5.5-4.78 7.23l7.46 5.78C43.82 37.21 46.5 31.22 46.5 24z"/>
+            <path fill="#FBBC05" d="M10.54 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.98-6.19z"/>
+            <path fill="#34A853" d="M24 38.5c-6.26 0-11.57-4.22-13.46-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48c6.48 0 11.93-2.13 15.89-5.81l-7.46-5.78c-2.11 1.42-4.81 2.09-4.43 2.09z"/>
+          </svg>
+          <span>Войти через Google</span>
+        </button>
+
+        <button class="apple-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18px" height="18px" fill="#ffffff">
+            <path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.1,16.67C20.08,16.74 19.67,18.11 18.71,19.5M15.97,4.17C16.63,3.37 17.07,2.28 16.95,1C16,1.04 14.9,1.6 14.24,2.38C13.68,3.04 13.19,4.14 13.34,5.39C14.39,5.47 15.4,4.88 15.97,4.17Z"/>
+          </svg>
+          <span>Войти через Apple</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
